@@ -38,6 +38,7 @@ pipeline {
         }
         stage('Check Page') {
             steps {
+		sh 'sleep 5'
                 sh 'curl -f http://localhost:8080/'
             }
         }
