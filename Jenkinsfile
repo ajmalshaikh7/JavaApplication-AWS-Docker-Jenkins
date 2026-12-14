@@ -36,5 +36,10 @@ pipeline {
                 '''
             }
         }
+        stage('Check Page') {
+            steps {
+                sh 'curl -f http://localhost:8080/'
+            }
+        }
     }
 }
